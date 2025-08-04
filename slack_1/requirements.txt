@@ -1,0 +1,4 @@
+python-dotenv
+slack_bolt
+slack_sdk
+openai
